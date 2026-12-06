@@ -1,4 +1,9 @@
-# YouTube Max Downloader — App per scaricare video e MP3
+# YouTube Max Downloader
+App per scaricare video e MP3
+
+<p align="center">
+  <img src="screen/youtubemaxdownloader-banner.png" alt="IlluminaGIS" width="100%">
+</p>
 
 [![Release](https://img.shields.io/badge/Release-v1.0.0-blue)](https://github.com/maxsassano/YoutubeMaxDownloader/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Android-informational)](https://github.com/maxsassano/YoutubeMaxDownloader)
